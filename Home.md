@@ -185,6 +185,8 @@ _Spend 30,000 or more Maica in a single transaction_
 
 ### **Collector**
 
+Each "Collector" achievement has the same requirements:
+
 _Have 9 of every (color) jewel in your inventory at the same time_
 
 * Each jewel color has four subtypes: Holy, Beast, Power, and Wisdom. You can only carry 9 of each subtype, per color, for a total of 36 jewels each.
