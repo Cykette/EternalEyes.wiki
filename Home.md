@@ -183,7 +183,7 @@ _Spend 30,000 or more Maica in a single transaction_
 ![Eternal_Eyes_018_Yellow_(Badge)](https://github.com/Cykette/EternalEyes/assets/97459553/012cc90d-ccce-40cc-af5c-052b2b89a79c)
 ![Eternal_Eyes_019_White_(Badge)](https://github.com/Cykette/EternalEyes/assets/97459553/01da80c3-7105-4c1b-a3a4-18ff76486e1d)
 
-### **Collector***
+### **Collector**
 
 _Have 9 of every (color) jewel in your inventory at the same time_
 
